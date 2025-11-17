@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projetos - Plataforma Solidária</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Menu principal">
+      <a class="brand" href="index.html" data-link="/index.html"><i class="fa-solid fa-hands-holding-heart"></i> Plataforma Solidária</a>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" href="index.html" data-link="/index.html">Início</a></li>
+        <li role="none"><a role="menuitem" href="projetos.html" data-link="/projetos.html" aria-current="page">Projetos</a></li>
+        <li role="none"><a role="menuitem" href="cadastro.html" data-link="/cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main" tabindex="-1">
+    <h1>Projetos Sociais</h1>
+    <p style="color: var(--color-neutral-600); margin-bottom: 2rem;">Conheça as iniciativas que estamos desenvolvendo para transformar vidas.</p>
+
+    <section class="projects" aria-live="polite">
+      <div id="projectsList"></div>
+    </section>
+
+    <details class="project-add">
+      <summary><i class="fa-solid fa-plus"></i> Adicionar novo projeto</summary>
+      <form id="addProjectForm">
+        <label for="pTitle">Título do projeto</label>
+        <input id="pTitle" name="title" type="text" required />
+        <label for="pDesc">Descrição</label>
+        <textarea id="pDesc" name="desc" rows="4" placeholder="Descreva brevemente o projeto..."></textarea>
+        <label for="pImg">URL da imagem</label>
+        <input id="pImg" name="img" type="text" placeholder="https://..." />
+        <div class="form-actions">
+          <button class="btn" type="submit">Adicionar Projeto</button>
+        </div>
+      </form>
+    </details>
+
+    <template id="projectCardTemplate">
+      <article class="project-card" role="article">
+        <img src="" alt="" />
+        <h2 class="project-title"></h2>
+        <p class="project-desc"></p>
+      </article>
+    </template>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Plataforma Solidária. Desenvolvido com <i class="fa-solid fa-heart"></i> para a educação.</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
